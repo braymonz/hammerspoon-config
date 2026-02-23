@@ -23,7 +23,7 @@ My personal [Hammerspoon](https://www.hammerspoon.org/) configuration for macOS 
 mv ~/.hammerspoon ~/.hammerspoon.backup
 
 # Clone this repo
-git clone https://github.com/YOUR_USERNAME/hammerspoon-config.git ~/.hammerspoon
+git clone https://github.com/braymonz/hammerspoon-config.git ~/.hammerspoon
 
 # Reload Hammerspoon (or launch it)
 ```
