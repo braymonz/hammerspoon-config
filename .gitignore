@@ -1,0 +1,6 @@
+# Hammerspoon generated files
+*.log
+.DS_Store
+
+# Spoon downloads (if using SpoonInstall)
+Spoons/*.spoon.zip
