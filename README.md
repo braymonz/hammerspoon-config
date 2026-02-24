@@ -50,7 +50,7 @@ All configuration lives in `init.lua`. Each spoon is loaded and configured there
 
 ```lua
 local config = {
-    hyper = {"cmd", "alt", "ctrl"},  -- Global modifier keys
+    hyper = {"alt", "ctrl"},  -- Global modifier keys
     -- ... feature-specific settings
 }
 

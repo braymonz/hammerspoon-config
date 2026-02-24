@@ -32,7 +32,7 @@ require('hs.ipc')
 
 local config = {
     -- Modifier key combination (Hyper key)
-    hyper = {"cmd", "alt", "ctrl", "shift"},
+    hyper = {"alt", "ctrl"},
     
     -- Window animation (0 = instant)
     animationDuration = 0,
